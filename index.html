@@ -65,6 +65,12 @@
             </div>
         </div>
 
+        <!-- Acceso rápido a Colaborar -->
+        <a href="colaborar.html" class="hidden sm:flex items-center gap-2 px-3.5 py-2 rounded-lg bg-rose-500/15 hover:bg-rose-500/25 text-rose-300 border border-rose-500/30 text-xs font-semibold transition-all whitespace-nowrap">
+            <i class="fa-solid fa-hand-holding-heart text-rose-400"></i>
+            <span>Colaborar</span>
+        </a>
+
     </header>
 
     <div class="flex-1 flex overflow-hidden">
@@ -87,6 +93,13 @@
                 <span>Destacados</span>
             </button>
 
+            <div class="my-2 border-t border-slate-800/60"></div>
+
+            <a href="colaborar.html" class="sidebar-btn flex items-center gap-3 px-4 py-2.5 rounded-lg text-sm font-medium text-slate-400 hover:text-rose-300 hover:bg-rose-500/10 border border-transparent hover:border-rose-500/20 transition-all">
+                <i class="fa-solid fa-hand-holding-heart text-base w-5 text-center text-rose-400"></i>
+                <span>Colaborar</span>
+            </a>
+
             <div class="mt-auto pt-4 border-t border-slate-800/60">
                 <div class="p-3 rounded-xl bg-slate-900/40 border border-slate-800 text-xs text-slate-400">
                     <p class="font-semibold text-slate-300 mb-1">GitHub Pages Ready</p>
@@ -104,6 +117,10 @@
                 <button onclick="filterCategory('herramientas')" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs font-medium whitespace-nowrap">Herramientas</button>
                 <button onclick="filterCategory('juegos')" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs font-medium whitespace-nowrap">Juegos</button>
                 <button onclick="filterCategory('destacados')" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs font-medium whitespace-nowrap">Destacados</button>
+                <a href="colaborar.html" class="px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-300 text-xs font-medium whitespace-nowrap flex items-center gap-1.5">
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+                    <span>Colaborar</span>
+                </a>
             </div>
 
             <!-- Hero Banner -->
@@ -147,7 +164,7 @@
             </section>
 
             <!-- Sección: Herramientas -->
-            <section class="app-section" data-section="herramientas">
+            <section id="herramientas" class="app-section" data-section="herramientas">
                 <div class="flex items-center justify-between mb-4">
                     <h2 class="text-xl font-bold text-white tracking-tight flex items-center gap-2">
                         <i class="fa-solid fa-toolbox text-blue-400 text-sm"></i> Herramientas de Desarrollo
@@ -159,7 +176,7 @@
             </section>
 
             <!-- Sección: Juegos & Proyectos -->
-            <section class="app-section" data-section="juegos">
+            <section id="juegos" class="app-section" data-section="juegos">
                 <div class="flex items-center justify-between mb-4">
                     <h2 class="text-xl font-bold text-white tracking-tight flex items-center gap-2">
                         <i class="fa-solid fa-gamepad text-purple-400 text-sm"></i> Juegos & Experimentos
@@ -206,6 +223,16 @@
                     <p id="modalDescription" class="text-sm text-slate-300 leading-relaxed">
                         Descripción detallada del software...
                     </p>
+                </div>
+
+
+                <!-- Calificación del Usuario -->
+                <div class="vote-section rounded-xl bg-slate-900/50 border border-slate-800 p-4">
+                    <h4 class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-3">Tu calificación</h4>
+                    <div id="modalVoteStars" class="flex items-center gap-2 text-2xl">
+                        <!-- Estrellas interactivas renderizadas por JS -->
+                    </div>
+                    <p id="modalVoteInfo" class="text-xs text-slate-500 mt-2">Haz clic en las estrellas para calificar</p>
                 </div>
 
                 <!-- Preview Box -->
